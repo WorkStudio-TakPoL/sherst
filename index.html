@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Шерсть, барбершоп во Владимире (демо-версия сайта)</title>
-<meta name="description" content="Демо-версия сайта барбершопа «Шерсть»: цены по уровню мастера, запись онлайн, адрес и часы работы.">
+<title>Шерсть, барбершоп во Владимире</title>
+<meta name="description" content="Барбершоп «Шерсть» во Владимире: цены по уровню мастера, запись онлайн, адрес и часы работы.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://workstudio-takpol.github.io/sherst/">
 <meta property="og:title" content="Шерсть, барбершоп во Владимире">
-<meta property="og:description" content="Демо-версия сайта: цены по уровню мастера, запись онлайн, адрес и часы работы">
+<meta property="og:description" content="Цены по уровню мастера, запись онлайн, адрес и часы работы">
 <meta property="og:image" content="https://workstudio-takpol.github.io/sherst/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -33,7 +33,6 @@ a{color:inherit}ul{list-style:none;padding:0}
 :focus-visible{outline:3px solid #ffb27a;outline-offset:4px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 canvas{display:block;position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .6s}canvas.on{opacity:1}
-.demo{background:#0a1411;color:var(--mute);font-size:.875rem;line-height:1.4;padding:8px var(--pad);text-align:center}
 h2{font:900 clamp(4rem,11vw,10rem)/.84 Fira,Impact,sans-serif;text-transform:uppercase}
 /* Заголовок, разрезанный бритвой */
 .cut{position:relative;display:inline-block;--c:0}
@@ -43,7 +42,7 @@ h2{font:900 clamp(4rem,11vw,10rem)/.84 Fira,Impact,sans-serif;text-transform:upp
 .cut::before{clip-path:polygon(0 -10%,100% -10%,100% 40%,0 62%);transform:translate(calc(var(--c)*-.5em),calc(var(--c)*-.1em));opacity:calc(1 - var(--c))}
 .cut::after{clip-path:polygon(0 62%,100% 40%,100% 115%,0 115%);transform:translate(calc(var(--c)*.5em),calc(var(--c)*.1em));opacity:calc(1 - var(--c))}
 
-.hero{position:relative;height:calc(100svh - 36px);min-height:560px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#1f3d34,var(--night) 70%)}
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#1f3d34,var(--night) 70%)}
 .wool{position:absolute;inset:0;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 @media(pointer:fine){.wool{cursor:none}}
 header{position:absolute;inset:0 0 auto;z-index:2;display:flex;align-items:center;gap:32px;padding:16px var(--pad);font:600 1.3rem/1 Fira,sans-serif}
@@ -118,11 +117,9 @@ footer{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;p
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 .nog{display:none}.no3d .nog{display:block;position:absolute;left:0;right:0;top:20%;text-align:center;font:600 min(29vw,56vh)/.8 Fira,sans-serif;color:#d98f52;text-transform:uppercase}.no3d .steel,.no3d .pole{display:none}.no3d .wool{cursor:auto}.no3d .price{grid-template-columns:minmax(0,1fr);padding-top:clamp(56px,9vh,96px)}@media(max-width:900px){.no3d .map{margin-top:32px}}@media(min-width:901px){.no3d .where{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}}
 main{overflow-x:clip}
-@media(max-width:560px){.hero{height:calc(100svh - 56px)}}
 </style>
 </head>
-<body>
-<p class="demo">Демо-версия, это неофициальный сайт. Цены и часы взяты с Яндекс Карт</p>
+<body data-shot="4500">
 <main>
 <div class="hero" data-hero>
   <h1 class="vh">Шерсть, барбершоп во Владимире</h1>
@@ -131,7 +128,7 @@ main{overflow-x:clip}
   <header><nav aria-label="Разделы"><a href="#price">Цены</a><a href="#duo">Отец и сын</a><a href="#care">Уход</a><a href="#where">Адрес</a></nav><a href="tel:+79209401777">+7 920 940-17-77</a></header>
   <div class="under">
     <p>Мужская парикмахерская на&nbsp;Большой Московской<span class="state" data-status></span></p>
-    <div class="act"><a class="btn" href="https://n251000.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn q" href="https://wa.me/79209401777" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="act"><a data-main class="btn" href="https://n251000.yclients.ru/" target="_blank" rel="noopener">Записаться онлайн</a><a class="btn q" href="https://wa.me/79209401777" target="_blank" rel="noopener">WhatsApp</a></div>
   </div>
 </div>
 
@@ -182,7 +179,7 @@ main{overflow-x:clip}
   <div class="map" data-map="https://yandex.ru/map-widget/v1/?ll=40.40205%2C56.129249&mode=search&oid=52551702168&ol=biz&z=17"></div>
 </section>
 </main>
-<footer><p>Демо-сайт подготовил Арсений, чтобы показать, как может выглядеть сайт барбершопа. Он не принадлежит «Шерсти» и скрыт от поисковиков</p><a href="tel:+79209401777">+7 920 940-17-77</a></footer>
+<footer><p>Шерсть, барбершоп во Владимире</p><a href="tel:+79209401777">+7 920 940-17-77</a></footer>
 <div class="bar" data-bar><a href="tel:+79209401777">Позвонить</a><a href="https://n251000.yclients.ru/" target="_blank" rel="noopener">Записаться</a></div>
 <script defer src="assets/app.js"></script>
 </body>
